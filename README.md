@@ -32,5 +32,5 @@
 </div>
 <br><br>
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/81246bf0-4911-430b-b71e-55a5d0c8b739"/>
+  <img src="https://github.com/user-attachments/assets/cc2ef335-8ecb-4510-8962-adc03ac2821b"/>
 </div>
