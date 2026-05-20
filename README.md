@@ -4,9 +4,7 @@
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=FFFFFF&center=true&width=435&lines=A+lifelong+learner;Exploring+Web+%26+Machine+Learning;Always+curious,+always+building."/>
   </a>
 </div>
-
 <br><br>
-
 <div align="center">
   <span style="font-size: 32px;">
     ✦ Tech Stack ✦
