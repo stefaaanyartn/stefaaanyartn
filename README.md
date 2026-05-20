@@ -1,16 +1,38 @@
-## Hi there 👋
+<div align="center">
+  <h1>Hi, I'm Stefany Artana 🐨!</h1>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=FFFFFF&center=true&width=435&lines=A+lifelong+learner;Exploring+Web+%26+Machine+Learning;Always+curious,+always+building."/>
+  </a>
+</div>
 
-<!--
-**stefaaanyartn/stefaaanyartn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br><br>
 
-Here are some ideas to get you started:
+<div align="center">
+  <span style="font-size: 32px;">
+    ✦ Tech Stack ✦
+  </span>
+  <br><br>
+  <img src="https://skillicons.dev/icons?i=js,html,css,python,java,figma,git,vscode,github" />
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br><br>
+
+<div align="center">
+  <span style="font-size: 32px;">
+    🔗 Connect with Me
+  </span>
+  <br><br>
+  <a href="mailto:stefanyartana23@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-1f1f1f?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://linkedin.com/in/StefanyArtana">
+    <img src="https://img.shields.io/badge/LinkedIn-1f1f1f?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://instagram.com/nayaodie">
+    <img src="https://img.shields.io/badge/Instagram-1f1f1f?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+</div>
+<br><br>
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/81246bf0-4911-430b-b71e-55a5d0c8b739"/>
+</div>
