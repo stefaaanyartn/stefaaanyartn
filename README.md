@@ -26,7 +26,7 @@
   <a href="https://linkedin.com/in/StefanyArtana">
     <img src="https://img.shields.io/badge/LinkedIn-1f1f1f?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://instagram.com/nayaodie">
+  <a href="https://instagram.com/stefaaanyyy">
     <img src="https://img.shields.io/badge/Instagram-1f1f1f?style=for-the-badge&logo=instagram&logoColor=white"/>
   </a>
 </div>
